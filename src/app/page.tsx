@@ -673,22 +673,25 @@ export default function Home() {
 
       {/* ─── SHOWREEL PLACEHOLDER ─── */}
       <section id="showreel" className="mx-auto max-w-7xl px-5 py-16 sm:px-8">
-        <p className="text-xs font-bold uppercase tracking-[0.25em] text-ink/50">
-          Reel · 2026
-        </p>
-        <h2 className="mt-2 font-blocky text-3xl font-bold uppercase tracking-tight sm:text-4xl">
-          See the show, <span className="text-ink/60">not just the photos.</span>
-        </h2>
+        <div className="grid grid-cols-1 items-center gap-10 md:grid-cols-2">
+          <div className="text-center md:text-left">
+            <p className="text-xs font-bold uppercase tracking-[0.25em] text-ink/50">
+              Reel · 2026
+            </p>
+            <h2 className="mt-2 font-blocky text-3xl font-bold uppercase tracking-tight sm:text-4xl">
+              See the show, <span className="text-ink/60">not just the photos.</span>
+            </h2>
+          </div>
 
-        <div className="relative mt-8 aspect-video overflow-hidden border-2 border-ink bg-ink shadow-[8px_8px_0px_0px_var(--color-ink)]">
-          <video
-            src="/showreel.mp4"
-            className="w-full h-full object-cover rounded-2xl shadow-2xl"
-            controls
-            playsInline
-            preload="metadata"
-            poster="/logo.png"
-          />
+          <div className="relative mx-auto aspect-[9/16] w-full max-w-[340px] overflow-hidden rounded-[24px] border border-black/15 bg-black shadow-[0_12px_40px_rgba(0,0,0,0.18)] sm:max-w-[380px]">
+            <video
+              src="/showreel.mp4"
+              controls
+              playsInline
+              preload="metadata"
+              className="w-full h-full object-cover"
+            />
+          </div>
         </div>
       </section>
 
